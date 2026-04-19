@@ -1,0 +1,7 @@
+{
+  "name": "tiny-router",
+  "version": "0.1.0",
+  "description": "A tiny CommonJS router utility — fixture for the 2026-04-23 brownfield-on-Gemini demo.",
+  "main": "index.js",
+  "license": "MIT"
+}
